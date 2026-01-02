@@ -1,0 +1,25 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie & Series Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <h1>Welcome to Movie & Series Hub</h1>
+
+  <p>
+    Hollywood • Bollywood • Web Series
+  </p>
+
+  <p>
+    Watch trailers and find where to watch or download legally.
+  </p>
+
+  <a href="https://www.netflix.com" target="_blank">
+    Download / Watch on Netflix
+  </a>
+
+</body>
+</html>
